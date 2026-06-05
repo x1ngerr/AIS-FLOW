@@ -87,6 +87,4 @@ Each run writes a combined CSV file and a saved LightGBM classifier file. The cl
 
 The code sets Python, NumPy, and PyTorch seeds to 42 by default, uses a stratified 80 percent training and 20 percent test split, and runs on CPU by default for reproducibility across reviewer environments. If a GPU run is desired, set `USE_CPU_ONLY = False` in `src/ais_flow/config.py`.
 
-## Citation Context
 
-This repository implements the computational workflow described in the AIS FLOW manuscript. The original method components are ReliefF feature selection, VIME tabular representation learning, and LightGBM classification. The released dataset file contains synthetic example values for the seven selected predictors, so the repository focuses on VIME representation learning, LightGBM classifier training, model saving, and metric reporting.
